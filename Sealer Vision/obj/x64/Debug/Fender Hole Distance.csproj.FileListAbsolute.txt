@@ -1,0 +1,20 @@
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormSystem.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormToolCalibration.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormToolDistance.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormToolCaliper.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormImageMask.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormMain.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormModel.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormSetup.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormStart.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormToolBlob.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormToolEmpty.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormToolPattern.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.FormHoleDistance.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\FAVIS.Properties.Resources.resources
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\Fender Hole Distance.csproj.GenerateResource.Cache
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\bin\x64\Debug\Fender Hole Distance.exe.config
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\bin\x64\Debug\Fender Hole Distance.exe
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\bin\x64\Debug\Fender Hole Distance.pdb
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\Fender Hole Distance.exe
+D:\01. PROJECT\2017\HMMA\Welding hole\Fender Hole Distance_17.09.22(VP8.2)\Fender Hole Distance\obj\x64\Debug\Fender Hole Distance.pdb

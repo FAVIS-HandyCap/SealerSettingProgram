@@ -1,0 +1,337 @@
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.exe.config
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\CPM Robot Vision.exe
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\CPM Robot Vision.pdb
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.exe
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.pdb
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Automation.BDaq.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\MySql.Data.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\stdole.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\uEyeDotNet.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ToolGroup.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Interop.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Comm.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Blob.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Core.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.CorePlus.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Display.Controls.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.FGGigE.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ID.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageFile.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageProcessing.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PixelMap.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PMAlign.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Display.Controls.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Graphic.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\MySql.Data.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Core.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ToolGroup.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Comm.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\Panorama Sealer Vision.csprojResolveAssemblyReference.cache
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.ControlForm.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormAlarm.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolColorHistogram.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormColorConvert.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormPartList.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormSystem.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCalibration.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCrossSection.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolDistance.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCaliper.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormImageMask.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormMain.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormModel.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormSetup.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormStart.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolBlob.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolEmpty.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolPattern.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormHoleDistance.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolID.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.Properties.Resources.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP8.2)\Panorama Sealer Vision\obj\x64\Debug\Panorama Sealer Vision.csproj.GenerateResource.Cache
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.exe.config
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.exe
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.pdb
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Automation.BDaq.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Blob.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.CorePlus.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Display.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.FGGigE.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ID.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageFile.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageProcessing.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PixelMap.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PMAlign.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Display.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Graphic.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\MySql.Data.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\stdole.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\uEyeDotNet.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ToolGroup.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Interop.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Comm.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Blob.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Core.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.CorePlus.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Display.Controls.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.FGGigE.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ID.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageFile.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageProcessing.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PixelMap.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PMAlign.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Display.Controls.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Graphic.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\MySql.Data.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Core.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ToolGroup.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Comm.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.ControlForm.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormAlarm.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolColorHistogram.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormColorConvert.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormPartList.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormSystem.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCalibration.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCrossSection.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolDistance.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCaliper.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormImageMask.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormMain.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormModel.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormSetup.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormStart.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolBlob.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolEmpty.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolPattern.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormHoleDistance.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolID.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.Properties.Resources.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\Panorama Sealer Vision.csproj.GenerateResource.Cache
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\CPM Robot Vision.exe
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\CPM Robot Vision.pdb
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.12(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\Panorama Sealer Vision.csprojResolveAssemblyReference.cache
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.exe.config
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.exe
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.pdb
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Automation.BDaq.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Blob.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.CorePlus.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Display.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.FGGigE.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ID.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageFile.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageProcessing.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PixelMap.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PMAlign.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Display.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Graphic.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\MySql.Data.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\stdole.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\uEyeDotNet.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ToolGroup.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Interop.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Comm.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Blob.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Core.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.CorePlus.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Display.Controls.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.FGGigE.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ID.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageFile.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageProcessing.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PixelMap.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PMAlign.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Display.Controls.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Graphic.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\MySql.Data.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Core.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ToolGroup.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Comm.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.ControlForm.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormAlarm.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolColorHistogram.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormColorConvert.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormPartList.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormSystem.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCalibration.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCrossSection.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolDistance.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCaliper.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormImageMask.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormMain.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormModel.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormSetup.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormStart.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolBlob.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolEmpty.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolPattern.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormHoleDistance.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolID.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.Properties.Resources.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\Panorama Sealer Vision.csproj.GenerateResource.Cache
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\CPM Robot Vision.exe
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\CPM Robot Vision.pdb
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolSmRayHeight.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.19(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\Panorama Sealer Vision.csprojResolveAssemblyReference.cache
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.exe.config
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.exe
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.pdb
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Automation.BDaq.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Blob.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.CorePlus.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Display.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.FGGigE.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ID.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageFile.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageProcessing.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PixelMap.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PMAlign.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Display.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Graphic.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\MySql.Data.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\stdole.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\uEyeDotNet.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ToolGroup.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Interop.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Comm.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Blob.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Core.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.CorePlus.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Display.Controls.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.FGGigE.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ID.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageFile.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageProcessing.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PixelMap.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PMAlign.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Display.Controls.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Graphic.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\MySql.Data.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Core.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ToolGroup.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Comm.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\Panorama Sealer Vision.csprojResolveAssemblyReference.cache
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.ControlForm.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormAlarm.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolColorHistogram.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormColorConvert.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormPartList.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormSystem.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCalibration.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCrossSection.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolDistance.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCaliper.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormImageMask.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormMain.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormModel.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormSetup.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormStart.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolBlob.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolEmpty.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolPattern.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormHoleDistance.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolID.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolSmRayHeight.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.Properties.Resources.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\Panorama Sealer Vision.csproj.GenerateResource.Cache
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\CPM Robot Vision.exe
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.20(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\CPM Robot Vision.pdb
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.exe.config
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\CPM Robot Vision.exe
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\CPM Robot Vision.pdb
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.exe
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\CPM Robot Vision.pdb
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Automation.BDaq.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Blob.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.CorePlus.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Display.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.FGGigE.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ID.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageFile.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageProcessing.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PixelMap.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PMAlign.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Display.Controls.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Graphic.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\MySql.Data.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\stdole.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\uEyeDotNet.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ToolGroup.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Interop.Core.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Comm.dll
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Blob.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Core.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.CorePlus.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Display.Controls.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.FGGigE.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ID.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageFile.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ImageProcessing.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PixelMap.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.PMAlign.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Display.Controls.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Graphic.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\MySql.Data.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro3D.Core.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.ToolGroup.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\bin\x64\Debug\Cognex.VisionPro.Comm.xml
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\Panorama Sealer Vision.csprojResolveAssemblyReference.cache
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.ControlForm.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormAlarm.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolColorHistogram.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormColorConvert.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormPartList.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormSystem.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCalibration.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCrossSection.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolDistance.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolCaliper.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormImageMask.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormMain.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormModel.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormSetup.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormStart.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolBlob.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolEmpty.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolPattern.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormHoleDistance.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolID.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.FormToolSmRayHeight.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\FAVIS.Properties.Resources.resources
+D:\01. PROJECT\2017\HMMA\Paint\Panorama Sealer\Program\Panorama Sealer Vision 17.12.22(VP9.1)\Panorama Sealer Vision\obj\x64\Debug\Panorama Sealer Vision.csproj.GenerateResource.Cache

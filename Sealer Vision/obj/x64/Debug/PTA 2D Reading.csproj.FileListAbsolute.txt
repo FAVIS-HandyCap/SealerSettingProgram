@@ -1,0 +1,116 @@
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\bin\x64\Debug\Fender Hole Distance.exe.config
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\bin\x64\Debug\Fender Hole Distance.exe
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\bin\x64\Debug\Fender Hole Distance.pdb
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormSystem.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolCalibration.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolDistance.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolCaliper.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormImageMask.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormMain.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormModel.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormSetup.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormStart.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolBlob.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolEmpty.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolPattern.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormHoleDistance.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.Properties.Resources.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.csproj.GenerateResource.Cache
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\Fender Hole Distance.exe
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.13(VP8.2)\PTA 2D Reading\obj\x64\Debug\Fender Hole Distance.pdb
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\bin\x64\Debug\Fender Hole Distance.exe.config
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\bin\x64\Debug\Fender Hole Distance.exe
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\bin\x64\Debug\Fender Hole Distance.pdb
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\bin\x64\Debug\uEyeDotNet.dll
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormSystem.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolCalibration.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolDistance.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolCaliper.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormImageMask.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormMain.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormModel.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormSetup.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormStart.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolBlob.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolEmpty.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolPattern.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormHoleDistance.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolID.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.Properties.Resources.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.csproj.GenerateResource.Cache
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\Fender Hole Distance.exe
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.14(VP8.2)\PTA 2D Reading\obj\x64\Debug\Fender Hole Distance.pdb
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\bin\x64\Debug\PTA 2D Reading.exe.config
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\bin\x64\Debug\PTA 2D Reading.exe
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\bin\x64\Debug\PTA 2D Reading.pdb
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\bin\x64\Debug\uEyeDotNet.dll
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.csprojResolveAssemblyReference.cache
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormSystem.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolCalibration.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolDistance.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolCaliper.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormImageMask.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormMain.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormModel.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormSetup.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormStart.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolBlob.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolEmpty.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolPattern.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormHoleDistance.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolID.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.Properties.Resources.resources
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.csproj.GenerateResource.Cache
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.exe
+C:\FAVIS\PTA 2D Reading_17.10.16(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.pdb
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\bin\x64\Debug\PTA 2D Reading.exe.config
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.exe
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.pdb
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.csprojResolveAssemblyReference.cache
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormAlarm.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormSystem.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolCalibration.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolDistance.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolCaliper.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormImageMask.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormMain.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormModel.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormSetup.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormStart.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolBlob.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolEmpty.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolPattern.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormHoleDistance.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolID.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.Properties.Resources.resources
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.csproj.GenerateResource.Cache
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\bin\x64\Debug\PTA 2D Reading.exe
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\bin\x64\Debug\PTA 2D Reading.pdb
+D:\01. PROJECT\2017\PowerTech\2D Reading\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\bin\x64\Debug\uEyeDotNet.dll
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\bin\x64\Debug\PTA 2D Reading.exe.config
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\bin\x64\Debug\PTA 2D Reading.exe
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\bin\x64\Debug\PTA 2D Reading.pdb
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\bin\x64\Debug\uEyeDotNet.dll
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.csprojResolveAssemblyReference.cache
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormAlarm.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormSystem.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolCalibration.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolDistance.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolCaliper.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormImageMask.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormMain.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormModel.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormSetup.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormStart.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolBlob.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolEmpty.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolPattern.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormHoleDistance.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.FormToolID.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\FAVIS.Properties.Resources.resources
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.csproj.GenerateResource.Cache
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.exe
+C:\FAVIS\PTA 2D Reading_17.10.17(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.pdb
+D:\01. PROJECT\2017\Mobis AL\CPM Robot Vision\Program\MAL CPM Robot Vision 17.10.18(VP8.2)\PTA 2D Reading\bin\x64\Debug\PTA 2D Reading.exe.config
+D:\01. PROJECT\2017\Mobis AL\CPM Robot Vision\Program\MAL CPM Robot Vision 17.10.18(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.exe
+D:\01. PROJECT\2017\Mobis AL\CPM Robot Vision\Program\MAL CPM Robot Vision 17.10.18(VP8.2)\PTA 2D Reading\obj\x64\Debug\PTA 2D Reading.pdb
